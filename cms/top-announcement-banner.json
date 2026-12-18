@@ -5,7 +5,8 @@
     "enTextOrLocalizationPath": "Osmosis is upgrading to v33 at around 14:45 to 15:15 UTC today. Transactions will pause for about 20 minutes while validators upgrade. No action is needed.",
     "isWarning": true,
     "localStorageKey": "v33-upgrade-2026-12-18",
-    "startDate": "2026-12-18T14:30:00Z"
+    "startDate": "2026-12-18T14:30:00Z",
+    "endDate": "2026-12-18T20:00:00Z"
   },
   "localization": {
     "de": {},
